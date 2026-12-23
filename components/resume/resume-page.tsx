@@ -131,12 +131,16 @@ export function ResumePage({
               {resume.experience.map((experience) => (
                 <div key={experience.id} className="resume-entry">
                   <h3 className="resume-entry-title">
-                    <ExternalLink
-                      href={experience.website}
-                      className="text-inherit"
-                    >
-                      {experience.company} ({experience.location})
-                    </ExternalLink>
+                    {experience.website ? (
+                      <ExternalLink
+                        href={experience.website}
+                        className="text-inherit"
+                      >
+                        {experience.company} ({experience.location})
+                      </ExternalLink>
+                    ) : (
+                      `${experience.company} (${experience.location})`
+                    )}
                   </h3>
 
                   <div className="resume-entry-subtitle">
@@ -176,6 +180,26 @@ export function ResumePage({
                   {experience.bullets ? (
                     <BulletList bullets={experience.bullets} />
                   ) : null}
+                </div>
+              ))}
+            </section>
+
+            <section className="resume-section break-inside-avoid">
+              <h2 className="resume-section-title">
+                {resume.sections.education}
+              </h2>
+
+              {resume.education.map((education) => (
+                <div key={education.id} className="resume-entry compact">
+                  <h3 className="resume-entry-title">
+                    {education.school} ({education.location})
+                  </h3>
+                  <div className="resume-entry-subtitle">
+                    {education.detail} |{" "}
+                    <span className="whitespace-nowrap">
+                      {education.startYear} – {education.endYear}
+                    </span>
+                  </div>
                 </div>
               ))}
             </section>

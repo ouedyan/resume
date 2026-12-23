@@ -47,23 +47,23 @@
   }
 
   .resume-header {
-    @apply relative mb-10;
+    @apply relative mb-10 print:mb-6;
   }
 
   .resume-section {
-    @apply mb-12;
+    @apply mb-12 print:mb-6;
   }
 
   .resume-section-title {
-    @apply font-lft font-semibold text-resume-text-tertiary uppercase [font-size:12px] [line-height:1] tracking-section mb-6;
+    @apply font-lft font-semibold text-resume-text-tertiary uppercase [font-size:12px] [line-height:1] tracking-section mb-6 print:mb-3;
   }
 
   .resume-entry {
-    @apply mb-7;
+    @apply mb-7 print:mb-4;
   }
 
   .resume-entry.compact {
-    @apply mb-5 break-inside-avoid;
+    @apply mb-5 break-inside-avoid print:mb-3;
   }
 
   .resume-entry-title {
