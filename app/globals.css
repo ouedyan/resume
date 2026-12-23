@@ -62,6 +62,11 @@
     @apply mb-7 print:mb-4;
   }
 
+  /* A short role stays on one printed page. */
+  .resume-entry.whole {
+    @apply break-inside-avoid;
+  }
+
   .resume-entry.compact {
     @apply mb-5 break-inside-avoid print:mb-3;
   }
@@ -81,7 +86,7 @@
   }
 
   .resume-contact {
-    @apply not-italic font-lft font-light text-resume-text-secondary text-base leading-normal mb-2;
+    @apply not-italic font-lft font-light text-resume-text-secondary text-base leading-normal mb-2 print:text-[14px];
   }
 
   .resume-summary {
@@ -162,6 +167,6 @@
   /* Margin independent of print scale/zoom */
   margin-top: calc(0.4in / 0.76);
   margin-bottom: calc(0.4in / 0.76);
-  margin-left: calc(1in / 0.76);
-  margin-right: calc(1in / 0.76);
+  margin-left: calc(0.8in / 0.76);
+  margin-right: calc(0.8in / 0.76);
 }

@@ -69,7 +69,7 @@ export const turkishResume = {
           website: "https://moovtrack.com",
           bullets: [
             "Ürünün tamamını tasarlayıp geliştirdi: araştırma, tasarım, Android ve iOS için Flutter uygulaması, Next.js web uygulaması, Spring Boot ve PostgreSQL/PostGIS backend, kod olarak tanımlanmış Google Cloud altyapısı.",
-            "Çevrimdışı çalışan rota kaydı, bağlantıyla canlı paylaşım, kişiler, gruplar, herkese açık sayfalar ve bildirimler; Google Play ve TestFlight’ta herkese açık test.",
+            "Çevrimdışı çalışan rota kaydı, bağlantıyla canlı paylaşım, kişiler, gruplar, herkese açık sayfalar ve bildirimler; moovtrack.com, Google Play ve TestFlight’ta yayında.",
           ],
         },
         {

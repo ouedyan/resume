@@ -69,7 +69,7 @@ export const frenchResume = {
           website: "https://moovtrack.com",
           bullets: [
             "Conception et réalisation complètes du produit : étude, design, application Flutter pour Android et iOS, site Next.js, backend Spring Boot et PostgreSQL/PostGIS, infrastructure Google Cloud décrite en code.",
-            "Enregistrement d’un parcours même sans réseau, partage en direct par lien, contacts, groupes, pages publiques et notifications ; tests publics ouverts sur Google Play et TestFlight.",
+            "Enregistrement d’un parcours même sans réseau, partage en direct par lien, contacts, groupes, pages publiques et notifications ; en ligne sur moovtrack.com, Google Play et TestFlight.",
           ],
         },
         {
@@ -77,7 +77,7 @@ export const frenchResume = {
           name: "eSelio, commerce social et paiement protégé",
           website: "https://eselio.com",
           bullets: [
-            "Conception du produit : étude du marché et du cadre réglementaire, parcours, design, marque et site de présentation.",
+            "Conception du produit : marché, cadre réglementaire, parcours, design, marque et site eselio.com.",
           ],
         },
         {

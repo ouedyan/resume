@@ -92,7 +92,7 @@ export function ResumePage({
                 </div>
               </div>
 
-              <h1 className="mb-5 pt-[86px] font-lft text-[28px] font-semibold uppercase leading-none tracking-name text-resume-text-primary md:pt-0 print:pt-[86px]">
+              <h1 className="mb-5 pt-[86px] font-lft text-[28px] font-semibold uppercase leading-none tracking-name text-resume-text-primary md:pt-0 print:pt-[68px]">
                 {profile.name}
               </h1>
 
@@ -114,7 +114,10 @@ export function ResumePage({
                   <a href={`mailto:${profile.email}`}>{profile.email}</a>
                 </ContactItem>
                 <ContactItem>
-                  <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>
+                  <a
+                    className="whitespace-nowrap"
+                    href={`tel:${profile.phone.replace(/\s/g, "")}`}
+                  >
                     {profile.phone}
                   </a>
                 </ContactItem>
@@ -129,7 +132,14 @@ export function ResumePage({
               </h2>
 
               {resume.experience.map((experience) => (
-                <div key={experience.id} className="resume-entry">
+                <div
+                  key={experience.id}
+                  className={
+                    experience.projects?.length
+                      ? "resume-entry"
+                      : "resume-entry whole"
+                  }
+                >
                   <h3 className="resume-entry-title">
                     {experience.website ? (
                       <ExternalLink
