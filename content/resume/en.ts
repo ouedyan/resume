@@ -35,7 +35,7 @@ export const englishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Senior software engineer and founder of SELINEXT, with more than six years of experience building web and mobile products, secure backends, and cloud platforms, from research to operations. Recent work includes a training and evaluation platform for a banking group, MoovTrack (location sharing on the web, Android, and iOS), and contracts with teams in Türkiye and South Africa, with particular attention to security, performance, and reliability.",
+      "Senior software engineer and founder of SELINEXT, with more than six years of experience building web and mobile products, secure backends, and cloud platforms, from research to operations. Recent work includes a training and evaluation platform for a banking group, MoovTrack (location tracking platform on the web, Android, and iOS), and contracts with teams in Türkiye and South Africa, with particular attention to security, performance, and reliability.",
     currentRole: "Founder & Principal Software Engineer",
     currentOrganization: {
       name: "SELINEXT",
@@ -65,11 +65,11 @@ export const englishResume = {
         },
         {
           id: "moovtrack",
-          name: "MoovTrack, location sharing by link",
+          name: "MoovTrack, location tracking platform",
           website: "https://moovtrack.com",
           bullets: [
             "Designed and built the whole product: research, design, Flutter app for Android and iOS, Next.js web app, Spring Boot and PostgreSQL/PostGIS backend, and Google Cloud infrastructure as code.",
-            "Offline-safe route recording, live sharing by link, contacts, groups, public pages, and notifications; live on moovtrack.com, Google Play, and TestFlight.",
+            "Records routes even without a network and shares them live by link, each viewer seeing only what they are given; markers, visits, zones, and history. Live on moovtrack.com, Google Play, and TestFlight.",
           ],
         },
         {

@@ -35,7 +35,7 @@ export const turkishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Web ve mobil ürünler, güvenli backend sistemleri ve bulut platformları geliştirmede altı yılı aşkın deneyime sahip kıdemli yazılım mühendisi; SELINEXT’in kurucusu. Son çalışmaları arasında bir bankacılık grubu için eğitim ve değerlendirme platformu, MoovTrack (web, Android ve iOS’ta konum paylaşımı) ile Türkiye ve Güney Afrika’daki ekiplerle yürütülen projeler yer alıyor. Güvenlik, performans ve güvenilirliğe özel önem veriyor.",
+      "Web ve mobil ürünler, güvenli backend sistemleri ve bulut platformları geliştirmede altı yılı aşkın deneyime sahip kıdemli yazılım mühendisi; SELINEXT’in kurucusu. Son çalışmaları arasında bir bankacılık grubu için eğitim ve değerlendirme platformu, MoovTrack (web, Android ve iOS’ta konum takip platformu) ile Türkiye ve Güney Afrika’daki ekiplerle yürütülen projeler yer alıyor. Güvenlik, performans ve güvenilirliğe özel önem veriyor.",
     currentRole: "Kurucu ve Baş Yazılım Mühendisi",
     currentOrganization: {
       name: "SELINEXT",
@@ -65,11 +65,11 @@ export const turkishResume = {
         },
         {
           id: "moovtrack",
-          name: "MoovTrack, bağlantıyla konum paylaşımı",
+          name: "MoovTrack, konum takip platformu",
           website: "https://moovtrack.com",
           bullets: [
             "Ürünün tamamını tasarlayıp geliştirdi: araştırma, tasarım, Android ve iOS için Flutter uygulaması, Next.js web uygulaması, Spring Boot ve PostgreSQL/PostGIS backend, kod olarak tanımlanmış Google Cloud altyapısı.",
-            "Çevrimdışı çalışan rota kaydı, bağlantıyla canlı paylaşım, kişiler, gruplar, herkese açık sayfalar ve bildirimler; moovtrack.com, Google Play ve TestFlight’ta yayında.",
+            "Ağ olmadan da rota kaydı, her izleyicinin yalnızca kendisine gösterileni gördüğü bağlantıyla canlı paylaşım, işaretler, ziyaretler, bölgeler ve geçmiş; moovtrack.com, Google Play ve TestFlight’ta yayında.",
           ],
         },
         {

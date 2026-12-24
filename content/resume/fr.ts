@@ -35,7 +35,7 @@ export const frenchResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Ingénieur logiciel senior et fondateur de SELINEXT, avec plus de six ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud, de l’étude à l’exploitation. Réalisations récentes : une plateforme de formation et d’évaluation pour un groupe bancaire, MoovTrack (suivi de localisation sur le web, Android et iOS) et des missions pour des équipes en Turquie et en Afrique du Sud, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité.",
+      "Ingénieur logiciel senior et fondateur de SELINEXT, avec plus de six ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud, de l’étude à l’exploitation. Réalisations récentes : une plateforme de formation et d’évaluation pour un groupe bancaire, MoovTrack (plateforme de suivi de localisation sur le web, Android et iOS) et des missions pour des équipes en Turquie et en Afrique du Sud, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité.",
     currentRole: "Fondateur et ingénieur logiciel principal",
     currentOrganization: {
       name: "SELINEXT",
@@ -65,11 +65,11 @@ export const frenchResume = {
         },
         {
           id: "moovtrack",
-          name: "MoovTrack, le suivi de localisation par lien",
+          name: "MoovTrack, plateforme de suivi de localisation",
           website: "https://moovtrack.com",
           bullets: [
             "Conception et réalisation complètes du produit : étude, design, application Flutter pour Android et iOS, site Next.js, backend Spring Boot et PostgreSQL/PostGIS, infrastructure Google Cloud décrite en code.",
-            "Enregistrement d’un parcours même sans réseau, partage en direct par lien, contacts, groupes, pages publiques et notifications ; en ligne sur moovtrack.com, Google Play et TestFlight.",
+            "Enregistrement des parcours même sans réseau, partage en direct par lien où chacun ne voit que ce qui lui est montré, repères, visites, zones et historique ; en ligne sur moovtrack.com, Google Play et TestFlight.",
           ],
         },
         {
