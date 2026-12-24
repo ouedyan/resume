@@ -117,7 +117,6 @@ export const turkishResume = {
       id: "zalisoft",
       company: "Zalisoft",
       location: "İstanbul, Türkiye",
-      website: "https://www.zalisoft.com",
       role: "Geliştirici, ardından Teknik Lider",
       startDate: "2021-09",
       endDate: "2024-09",

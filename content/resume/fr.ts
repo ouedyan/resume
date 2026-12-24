@@ -117,7 +117,6 @@ export const frenchResume = {
       id: "zalisoft",
       company: "Zalisoft",
       location: "Istanbul, Turquie",
-      website: "https://www.zalisoft.com",
       role: "Développeur, puis responsable technique",
       startDate: "2021-09",
       endDate: "2024-09",

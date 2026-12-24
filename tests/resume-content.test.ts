@@ -180,3 +180,9 @@ test("does not restore stale resume entries", () => {
     assert.doesNotMatch(searchable, /Go Mod Helper/i);
   }
 });
+
+test("never links to the Zalisoft domain, for sale since 2026", () => {
+  for (const locale of locales) {
+    assert.equal(JSON.stringify(getResume(locale)).includes("zalisoft.com"), false);
+  }
+});
