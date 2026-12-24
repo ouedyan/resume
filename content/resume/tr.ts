@@ -8,6 +8,7 @@ export const turkishResume = {
   },
   sections: {
     workExperience: "İş Deneyimi",
+    education: "Eğitim",
     openSource: "Seçilmiş Açık Kaynak Projeleri",
     technicalSkills: "Teknik Yetkinlikler",
     languages: "Diller",
@@ -34,7 +35,7 @@ export const turkishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Web, mobil, backend ve bulut sistemlerinin tesliminde 5 yılı aşkın deneyime sahip kıdemli full-stack ve platform mühendisi; SELINEXT’in kurucusu. Son dönemde yüksek performanslı Flutter uygulamaları, Spring Boot tabanlı OAuth 2.0/OIDC platformları, Next.js ürünleri ve Google Cloud üzerindeki üretim altyapıları üzerinde çalıştı. Yazılım mimarisi, uygulama güvenliği, performans optimizasyonu, DevSecOps ve ürünün uçtan uca hayata geçirilmesi konularında deneyimli.",
+      "Web ve mobil ürünler, güvenli backend sistemleri ve bulut platformları geliştirmede altı yılı aşkın deneyime sahip kıdemli yazılım mühendisi; SELINEXT’in kurucusu. Son çalışmaları arasında bir bankacılık grubu için eğitim ve değerlendirme platformu, MoovTrack (web, Android ve iOS’ta konum takip platformu) ile Türkiye ve Güney Afrika’daki ekiplerle yürütülen projeler yer alıyor. Güvenlik, performans ve güvenilirliğe özel önem veriyor.",
     currentRole: "Kurucu ve Baş Yazılım Mühendisi",
     currentOrganization: {
       name: "SELINEXT",
@@ -51,17 +52,39 @@ export const turkishResume = {
       startDate: "2024-09",
       endDate: null,
       summary:
-        "Uluslararası müşterilere ürün geliştirme, yazılım mimarisi, uygulama güvenliği ve bulut altyapısı hizmetleri sunan mühendislik şirketini kurdu ve teknik liderliğini yürütüyor.",
+        "Müşteriler için platformlar geliştiren, kendi ürünlerini tasarlayan ve proje sahiplerine danışmanlık veren bir mühendislik şirketi kurdu ve yönetiyor.",
       projects: [
         {
           id: "coris-sic",
           name: "Coris SIC eğitim ve değerlendirme platformu",
           bullets: [
-            "Next.js, React, Spring Boot, Java, PostgreSQL, Nginx ve Google Cloud Platform kullanılan ürünün uçtan uca mühendislik sorumluluğunu üstlendi.",
-            "Spring Authorization Server, MFA, JWT, RBAC, güvenli token yenileme/çıkış akışları ve canlı yetkilendirme kontrolleriyle OAuth 2.0/OIDC güvenlik mimarisini tasarladı.",
-            "Docker, OpenTofu, Ansible, GitHub Actions, Workload Identity Federation, Google Cloud IAP ve Cloudflare Tunnel ile beta ve üretim altyapılarını kurdu.",
-            "Semgrep, Trivy, SBOM üretimi, güvenlik kapıları, yapılandırılmış loglama, Google Cloud Ops Agent ve CrowdSec ile DevSecOps ve gözlemlenebilirlik süreçlerini oluşturdu.",
-            "Teknoloji yığınını Next.js 16, React 19, Tailwind CSS 4, Spring Boot 4, Spring Security 7 ve Java 25’e taşıdı; denetim günlüğü, geçmiş veri tamamlama, yerelleştirme ve otomatik testler geliştirdi.",
+            "Next.js, React, Spring Boot, Java, PostgreSQL, Nginx ve Google Cloud Platform kullanılan ürünün, üretime alma ve işletme dahil, uçtan uca mühendislik sorumluluğunu üstlendi.",
+            "Spring Authorization Server ile OAuth 2.0/OIDC güvenlik mimarisini tasarladı: iki aşamalı doğrulama, JWT, roller ve izinler, canlı yetkilendirme kontrolleri ve denetim günlüğü.",
+            "Docker, OpenTofu, Ansible, GitHub Actions ve Cloudflare Tunnel ile beta ve üretim ortamlarını kurdu; engelleyici güvenlik kontrolleri (Semgrep, Trivy, SBOM), izleme ve koruma (Google Cloud Ops Agent, CrowdSec) ekledi.",
+          ],
+        },
+        {
+          id: "moovtrack",
+          name: "MoovTrack, konum takip platformu",
+          website: "https://moovtrack.com",
+          bullets: [
+            "Ürünün tamamını tasarlayıp geliştirdi: araştırma, tasarım, Android ve iOS için Flutter uygulaması, Next.js web uygulaması, Spring Boot ve PostgreSQL/PostGIS backend, kod olarak tanımlanmış Google Cloud altyapısı.",
+            "Ağ olmadan da rota kaydı, her izleyicinin yalnızca kendisine gösterileni gördüğü bağlantıyla canlı paylaşım, işaretler, ziyaretler, bölgeler ve geçmiş; moovtrack.com, Google Play ve TestFlight’ta yayında.",
+          ],
+        },
+        {
+          id: "eselio",
+          name: "eSelio, sosyal ticaret ve korumalı ödeme",
+          website: "https://eselio.com",
+          bullets: [
+            "Ürün tasarımı: pazar ve mevzuat araştırması, kullanıcı akışları, arayüz tasarımı, marka ve tanıtım sitesi.",
+          ],
+        },
+        {
+          id: "advisory",
+          name: "Danışmanlık ve proje sahibi desteği",
+          bullets: [
+            "Bir danışmanlık firması için: fizibilite çalışması, yüklenici seçimi ve denetimi, altı modülün şartnamesi, mimari ve kurumsal kimliğin tamamlanması.",
           ],
         },
         {
@@ -86,9 +109,8 @@ export const turkishResume = {
       summary:
         "Simulon’un gerçek zamanlı 3D ve görsel efekt iş akışlarını destekleyen Flutter mobil, web ve masaüstü ürünlerinde görev aldı.",
       bullets: [
-        "Varlık ve yayın akışlarını eski GraphQL/Ferry/Hive yapısından; Riverpod, sonsuz sayfalama, Isar önbelleği, TTL ve stale-while-revalidate politikaları, LRU tahliyesi, normalize edilmiş varlıklar ve SSE senkronizasyonu kullanan yeniden kullanılabilir REST mimarisine taşıdı.",
-        "Kaynakları sınırlı Flutter/Unity iş akışlarını profilleyip optimize etti; önbellek ve ağ isteklerini paralelleştirdi, kritik olmayan işleri ana akıştan çıkardı, gereksiz yeniden oluşturmaları azalttı ve yenileme takılmalarıyla eski durum sorunlarını çözdü.",
-        "Yüklemeler, favoriler, yayınlar ve bulut işleri için reaktif senkronizasyon geliştirdi; Flutter Web/Masaüstü desteği, indirmeler, sahne/çekim/render akışları ve Blender entegrasyonu hata ayıklama çalışmalarını tamamladı.",
+        "Varlık ve yayın akışlarını Riverpod, yerel Isar önbelleği, sonsuz sayfalama ve gerçek zamanlı senkronizasyon (SSE) kullanan REST servislerine taşıdı.",
+        "Flutter/Unity performansını iyileştirdi; yükleme ve bulut işleri senkronizasyonu, web ve masaüstü desteği ile Blender entegrasyonu üzerinde çalıştı.",
       ],
     },
     {
@@ -96,18 +118,53 @@ export const turkishResume = {
       company: "Zalisoft",
       location: "İstanbul, Türkiye",
       website: "https://www.zalisoft.com",
-      role: "Frontend Web Teknik Lideri, React ve Flutter Geliştiricisi",
+      role: "Geliştirici, ardından Teknik Lider",
       startDate: "2021-09",
       endDate: "2024-09",
       summary:
-        "Flutter ve React geliştirme görevlerinden; e-ticaret, haber toplama, fintech ve gayrimenkul ürünlerinde frontend teknik liderliğine ilerledi.",
+        "Flutter ve React geliştirmeden; e-ticaret, haber, fintech ve gayrimenkul ürünlerinin arayüzden backend’e ve müşteri ilişkilerine uzanan teknik liderliğine ilerledi.",
       bullets: [
-        "Next.js, React, Flutter, Tailwind CSS, SSR, durum yönetimi, kimlik doğrulama, yetkilendirme ve uluslararasılaştırma kullanılan projelerde frontend mimarisine ve teslim süreçlerine liderlik etti; kod inceleme ve görev koordinasyonunu yürüttü.",
-        "Anneler Satılıyor’un sepetten 3-D Secure ve sipariş takibine uzanan web ödeme akışını geliştirdi; Flutter uygulamasının durum yönetimini BLoC ile yeniden tasarladı.",
-        "MyNews ve CCNews için 100’den fazla dili destekleyen içerik çıkarma ve çeviri özellikleri, ekran seslendirme yeteneği ve web/mobil istemciler geliştirdi.",
-        "Sipariş ve güvenli ödeme dahil Yeniha.tr frontend mimarisini kurdu; E-lira için karmaşık arayüzler, animasyonlar, yönetim araçları ve SEO çalışmaları gerçekleştirdi.",
+        "Next.js, React ve Flutter projelerinde mimariye ve teslim süreçlerine liderlik etti: durum yönetimi, kimlik doğrulama, uluslararasılaştırma, kod inceleme ve görev koordinasyonu.",
+        "Anneler Satıyor (e-ticaret): sepetten 3-D Secure ve sipariş takibine uzanan web ödeme akışı; Flutter uygulamasında BLoC ile yenilenen durum yönetimi.",
+        "MyNews ve CCNews (haber): 100’den fazla dilde makale çıkarma ve çeviri, sesli okuma.",
+        "Yeniha.tr ve E-lira: frontend mimarisi, sipariş ve güvenli ödeme, yönetim araçları, SEO.",
         "Zalisoft kurumsal sitesini yenileyerek görünürlükte %50’ye varan artışa katkı sağladı.",
       ],
+    },
+    {
+      id: "freelance",
+      company: "Freelance",
+      location: "Uzaktan",
+      role: "Bağımsız Android Geliştiricisi",
+      startDate: "2020-08",
+      endDate: "2021-09",
+      summary: "Üniversite öğrenimiyle birlikte yürütülen ilk geliştirme projeleri.",
+    },
+  ],
+  education: [
+    {
+      id: "firat",
+      school: "Fırat Üniversitesi",
+      location: "Elazığ, Türkiye",
+      detail: "Yazılım mühendisliği, birinci sınıf",
+      startYear: 2020,
+      endYear: 2021,
+    },
+    {
+      id: "aube-nouvelle",
+      school: "Université Aube Nouvelle",
+      location: "Ouagadougou, Burkina Faso",
+      detail: "Yazılım mühendisliği, birinci sınıf",
+      startYear: 2019,
+      endYear: 2020,
+    },
+    {
+      id: "prytanee",
+      school: "Prytanée militaire du Kadiogo",
+      location: "Burkina Faso",
+      detail: "PMK öğrencisi olarak Collège militaire Eyadéma, Togo: Elektronik lise diploması (F2), “Bien” derecesi",
+      startYear: 2012,
+      endYear: 2019,
     },
   ],
   projects: [
@@ -118,7 +175,7 @@ export const turkishResume = {
       startYear: 2022,
       endYear: 2025,
       description:
-        "Riverpod, GoRouter, tip güvenli tema sistemi, uluslararasılaştırma, API altyapısı, kod üretimi ve temiz mimari araçları içeren, üretime hazır açık kaynak Flutter başlangıç projesi.",
+        "Üretime hazır açık kaynak Flutter başlangıç projesi: Riverpod, GoRouter, tip güvenli tema, kod üretimi.",
     },
     {
       id: "nextjs-template",
@@ -127,7 +184,7 @@ export const turkishResume = {
       startYear: 2022,
       endYear: 2024,
       description:
-        "App Router, React Server Components, TypeScript ve ölçeklenebilir geliştirme araçlarıyla kurumsal projelere yönelik açık kaynak Next.js başlangıç projesi.",
+        "Açık kaynak Next.js başlangıç projesi: App Router, React Server Components, TypeScript.",
     },
   ],
   skillGroups: [

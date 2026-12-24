@@ -92,7 +92,7 @@ export function ResumePage({
                 </div>
               </div>
 
-              <h1 className="mb-5 pt-[86px] font-lft text-[28px] font-semibold uppercase leading-none tracking-name text-resume-text-primary md:pt-0 print:pt-[86px]">
+              <h1 className="mb-5 pt-[86px] font-lft text-[28px] font-semibold uppercase leading-none tracking-name text-resume-text-primary md:pt-0 print:pt-[68px]">
                 {profile.name}
               </h1>
 
@@ -114,7 +114,10 @@ export function ResumePage({
                   <a href={`mailto:${profile.email}`}>{profile.email}</a>
                 </ContactItem>
                 <ContactItem>
-                  <a href={`tel:${profile.phone.replace(/\s/g, "")}`}>
+                  <a
+                    className="whitespace-nowrap"
+                    href={`tel:${profile.phone.replace(/\s/g, "")}`}
+                  >
                     {profile.phone}
                   </a>
                 </ContactItem>
@@ -129,14 +132,25 @@ export function ResumePage({
               </h2>
 
               {resume.experience.map((experience) => (
-                <div key={experience.id} className="resume-entry">
+                <div
+                  key={experience.id}
+                  className={
+                    experience.projects?.length
+                      ? "resume-entry"
+                      : "resume-entry whole"
+                  }
+                >
                   <h3 className="resume-entry-title">
-                    <ExternalLink
-                      href={experience.website}
-                      className="text-inherit"
-                    >
-                      {experience.company} ({experience.location})
-                    </ExternalLink>
+                    {experience.website ? (
+                      <ExternalLink
+                        href={experience.website}
+                        className="text-inherit"
+                      >
+                        {experience.company} ({experience.location})
+                      </ExternalLink>
+                    ) : (
+                      `${experience.company} (${experience.location})`
+                    )}
                   </h3>
 
                   <div className="resume-entry-subtitle">
@@ -176,6 +190,26 @@ export function ResumePage({
                   {experience.bullets ? (
                     <BulletList bullets={experience.bullets} />
                   ) : null}
+                </div>
+              ))}
+            </section>
+
+            <section className="resume-section break-inside-avoid">
+              <h2 className="resume-section-title">
+                {resume.sections.education}
+              </h2>
+
+              {resume.education.map((education) => (
+                <div key={education.id} className="resume-entry compact">
+                  <h3 className="resume-entry-title">
+                    {education.school} ({education.location})
+                  </h3>
+                  <div className="resume-entry-subtitle">
+                    {education.detail} |{" "}
+                    <span className="whitespace-nowrap">
+                      {education.startYear} – {education.endYear}
+                    </span>
+                  </div>
                 </div>
               ))}
             </section>

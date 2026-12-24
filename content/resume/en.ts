@@ -8,6 +8,7 @@ export const englishResume = {
   },
   sections: {
     workExperience: "Work Experience",
+    education: "Education",
     openSource: "Selected Open Source",
     technicalSkills: "Technical Skills",
     languages: "Languages",
@@ -34,7 +35,7 @@ export const englishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Senior full-stack and platform engineer with 5+ years of experience delivering web, mobile, backend, and cloud systems. Founder of SELINEXT, with recent work spanning high-performance Flutter applications, Spring Boot OAuth/OIDC platforms, Next.js products, and production infrastructure on Google Cloud. Experienced in software architecture, application security, performance optimization, DevSecOps, and end-to-end product delivery.",
+      "Senior software engineer and founder of SELINEXT, with more than six years of experience building web and mobile products, secure backends, and cloud platforms, from research to operations. Recent work includes a training and evaluation platform for a banking group, MoovTrack (location tracking platform on the web, Android, and iOS), and contracts with teams in Türkiye and South Africa, with particular attention to security, performance, and reliability.",
     currentRole: "Founder & Principal Software Engineer",
     currentOrganization: {
       name: "SELINEXT",
@@ -51,17 +52,39 @@ export const englishResume = {
       startDate: "2024-09",
       endDate: null,
       summary:
-        "Founded and lead a software engineering company delivering product development, architecture, security, and cloud infrastructure for international clients.",
+        "Founded and runs an engineering, consulting, and digital products company: platforms built for clients, its own products, and project-owner advisory work.",
       projects: [
         {
           id: "coris-sic",
           name: "Coris SIC training and evaluation platform",
           bullets: [
-            "Lead end-to-end engineering across Next.js, React, Spring Boot, Java, PostgreSQL, Nginx, and Google Cloud Platform.",
-            "Designed the OAuth 2.0/OIDC security architecture with Spring Authorization Server, MFA, JWT, RBAC, secure refresh/logout flows, and live authorization checkpoints.",
-            "Built beta and production infrastructure with Docker, OpenTofu, Ansible, GitHub Actions, Workload Identity Federation, Google Cloud IAP, and Cloudflare Tunnel.",
-            "Established DevSecOps and observability pipelines with Semgrep, Trivy, SBOM generation, security gates, structured logging, Google Cloud Ops Agent, and CrowdSec.",
-            "Modernized the stack to Next.js 16, React 19, Tailwind CSS 4, Spring Boot 4, Spring Security 7, and Java 25; implemented audit journaling, historical backfill, localization, and automated tests.",
+            "Lead end-to-end engineering across Next.js, React, Spring Boot, Java, PostgreSQL, Nginx, and Google Cloud Platform, through production and operations.",
+            "Designed the OAuth 2.0/OIDC security architecture with Spring Authorization Server: two-factor authentication, JWT, roles and permissions, live authorization checks, and an audit journal.",
+            "Built beta and production environments with Docker, OpenTofu, Ansible, GitHub Actions, and Cloudflare Tunnel, with blocking security gates (Semgrep, Trivy, SBOM), monitoring, and protection (Google Cloud Ops Agent, CrowdSec).",
+          ],
+        },
+        {
+          id: "moovtrack",
+          name: "MoovTrack, location tracking platform",
+          website: "https://moovtrack.com",
+          bullets: [
+            "Designed and built the whole product: research, design, Flutter app for Android and iOS, Next.js web app, Spring Boot and PostgreSQL/PostGIS backend, and Google Cloud infrastructure as code.",
+            "Records routes even without a network and shares them live by link, each viewer seeing only what they are given; markers, visits, zones, and history. Live on moovtrack.com, Google Play, and TestFlight.",
+          ],
+        },
+        {
+          id: "eselio",
+          name: "eSelio, social commerce and protected payment",
+          website: "https://eselio.com",
+          bullets: [
+            "Product design: market and regulatory research, user journeys, interface design, brand, and presentation website.",
+          ],
+        },
+        {
+          id: "advisory",
+          name: "Consulting and project-owner advisory",
+          bullets: [
+            "For a consulting firm: feasibility study, vendor selection and supervision, specifications for six modules, architecture, and completion of the brand guidelines.",
           ],
         },
         {
@@ -86,9 +109,8 @@ export const englishResume = {
       summary:
         "Contributed across Simulon's Flutter mobile, web, and desktop products for real-time 3D and visual-effects workflows.",
       bullets: [
-        "Modernized asset and publication feeds from legacy GraphQL/Ferry/Hive flows to a reusable REST architecture using Riverpod, infinite pagination, Isar caching, TTL and stale-while-revalidate policies, LRU eviction, normalized entities, and SSE synchronization.",
-        "Profiled and optimized resource-constrained Flutter/Unity workflows by parallelizing cache and network fetches, moving noncritical work off the critical path, reducing rebuilds, and resolving refresh jank and stale-state issues.",
-        "Built reactive synchronization for uploads, favorites, publications, and cloud jobs, plus Flutter Web and Desktop support, downloads, scene/take/render workflows, and Blender integration debugging.",
+        "Moved asset and publication feeds to REST services with Riverpod, local Isar caching, infinite pagination, and real-time synchronization (SSE).",
+        "Optimized Flutter/Unity performance; built synchronization for uploads and cloud jobs, web and desktop support, and Blender integration debugging.",
       ],
     },
     {
@@ -96,18 +118,53 @@ export const englishResume = {
       company: "Zalisoft",
       location: "Istanbul, Türkiye",
       website: "https://www.zalisoft.com",
-      role: "Frontend Web Tech Lead, React & Flutter Developer",
+      role: "Developer, then Technical Lead",
       startDate: "2021-09",
       endDate: "2024-09",
       summary:
-        "Progressed from Flutter and React development into frontend technical leadership across e-commerce, news aggregation, fintech, and real-estate products.",
+        "Progressed from Flutter and React development to technical leadership of e-commerce, news, fintech, and real-estate products, from interface to backend and client relations.",
       bullets: [
-        "Led frontend architecture and delivery with Next.js, React, Flutter, Tailwind CSS, SSR, state management, authentication, authorization, internationalization, code review, and task coordination.",
-        "Built Anneler Satılıyor's web payment flow from basket through 3-D Secure and order tracking, and re-architected the Flutter application's state management with BLoC.",
-        "Developed MyNews and CCNews content extraction and translation capabilities supporting 100+ languages, audio screen reading, and web/mobile clients.",
-        "Architected Yeniha.tr's frontend, including ordering and secure payment, and delivered complex UI, animation, administration, and SEO work for E-lira.",
+        "Led architecture and delivery with Next.js, React, and Flutter: state management, authentication, internationalization, code review, and task coordination.",
+        "Anneler Satıyor (e-commerce): web payment flow from basket through 3-D Secure to order tracking, and Flutter state management re-architected with BLoC.",
+        "MyNews and CCNews (news): article extraction and translation in 100+ languages, with audio reading.",
+        "Yeniha.tr and E-lira: frontend architecture, ordering and secure payment, administration tools, SEO.",
         "Renewed Zalisoft's corporate website, contributing to an increase of up to 50% in visibility.",
       ],
+    },
+    {
+      id: "freelance",
+      company: "Freelance",
+      location: "Remote",
+      role: "Independent Android Developer",
+      startDate: "2020-08",
+      endDate: "2021-09",
+      summary: "First development contracts, carried out alongside university studies.",
+    },
+  ],
+  education: [
+    {
+      id: "firat",
+      school: "Fırat University",
+      location: "Elazığ, Türkiye",
+      detail: "Software engineering, first year",
+      startYear: 2020,
+      endYear: 2021,
+    },
+    {
+      id: "aube-nouvelle",
+      school: "Université Aube Nouvelle",
+      location: "Ouagadougou, Burkina Faso",
+      detail: "Software engineering, first year",
+      startYear: 2019,
+      endYear: 2020,
+    },
+    {
+      id: "prytanee",
+      school: "Prytanée militaire du Kadiogo",
+      location: "Burkina Faso",
+      detail: "PMK student at Collège militaire Eyadéma (Togo): baccalauréat in Electronics, with honours",
+      startYear: 2012,
+      endYear: 2019,
     },
   ],
   projects: [
@@ -118,7 +175,7 @@ export const englishResume = {
       startYear: 2022,
       endYear: 2025,
       description:
-        "Open-source, production-ready Flutter starter with Riverpod, GoRouter, type-safe theming, internationalization, API infrastructure, code generation, and clean-architecture tooling.",
+        "Open-source, production-ready Flutter starter: Riverpod, GoRouter, type-safe theming, code generation.",
     },
     {
       id: "nextjs-template",
@@ -127,7 +184,7 @@ export const englishResume = {
       startYear: 2022,
       endYear: 2024,
       description:
-        "Open-source, enterprise-oriented Next.js starter with App Router, React Server Components, TypeScript, and a comprehensive scalable-development toolchain.",
+        "Open-source Next.js starter: App Router, React Server Components, TypeScript.",
     },
   ],
   skillGroups: [

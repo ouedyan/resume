@@ -20,13 +20,22 @@ export type Experience = {
   id: string;
   company: string;
   location: string;
-  website: string;
+  website?: string;
   role: string;
   startDate: YearMonth;
   endDate: YearMonth | null;
   summary: string;
   bullets?: string[];
   projects?: ExperienceProject[];
+};
+
+export type Education = {
+  id: string;
+  school: string;
+  location: string;
+  detail: string;
+  startYear: number;
+  endYear: number;
 };
 
 export type OpenSourceProject = {
@@ -57,6 +66,7 @@ export type ResumeContent = {
   };
   sections: {
     workExperience: string;
+    education: string;
     openSource: string;
     technicalSkills: string;
     languages: string;
@@ -84,6 +94,7 @@ export type ResumeContent = {
     };
   };
   experience: Experience[];
+  education: Education[];
   projects: OpenSourceProject[];
   skillGroups: SkillGroup[];
   languages: SpokenLanguage[];

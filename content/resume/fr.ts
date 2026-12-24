@@ -8,6 +8,7 @@ export const frenchResume = {
   },
   sections: {
     workExperience: "Expérience professionnelle",
+    education: "Formation",
     openSource: "Projets open source sélectionnés",
     technicalSkills: "Compétences techniques",
     languages: "Langues",
@@ -34,7 +35,7 @@ export const frenchResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Ingénieur logiciel senior et fondateur de SELINEXT, avec plus de cinq ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud. Les missions récentes couvrent l’optimisation d’applications Flutter, les architectures OAuth 2.0/OIDC avec Spring Boot, les interfaces Next.js et l’exploitation sur Google Cloud. Une expertise qui s’étend de l’architecture à la mise en production, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité opérationnelle.",
+      "Ingénieur logiciel senior et fondateur de SELINEXT, avec plus de six ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud, de l’étude à l’exploitation. Réalisations récentes : une plateforme de formation et d’évaluation pour un groupe bancaire, MoovTrack (plateforme de suivi de localisation sur le web, Android et iOS) et des missions pour des équipes en Turquie et en Afrique du Sud, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité.",
     currentRole: "Fondateur et ingénieur logiciel principal",
     currentOrganization: {
       name: "SELINEXT",
@@ -51,17 +52,39 @@ export const frenchResume = {
       startDate: "2024-09",
       endDate: null,
       summary:
-        "Création et direction d’une société d’ingénierie logicielle qui accompagne des clients internationaux sur le développement produit, l’architecture, la sécurité applicative et l’infrastructure cloud.",
+        "Création et direction d’une société d’ingénierie, de conseil et de produits numériques : plateformes réalisées pour des clients, produits propres et assistance à maîtrise d’ouvrage.",
       projects: [
         {
           id: "coris-sic",
           name: "Plateforme de formation et d’évaluation Coris SIC",
           bullets: [
-            "Pilotage de l’ingénierie de bout en bout avec Next.js, React, Spring Boot, Java, PostgreSQL, Nginx et Google Cloud Platform.",
-            "Conception de l’architecture de sécurité OAuth 2.0/OIDC avec Spring Authorization Server, MFA, JWT, RBAC, renouvellement et déconnexion sécurisés, ainsi que des contrôles d’autorisation en temps réel.",
-            "Mise en place des environnements bêta et production avec Docker, OpenTofu, Ansible, GitHub Actions, Workload Identity Federation, Google Cloud IAP et Cloudflare Tunnel.",
-            "Industrialisation de la sécurité et de l’observabilité avec Semgrep, Trivy, génération de SBOM, contrôles bloquants, logs structurés, Google Cloud Ops Agent et CrowdSec.",
-            "Modernisation vers Next.js 16, React 19, Tailwind CSS 4, Spring Boot 4, Spring Security 7 et Java 25, avec journal d’audit, reprise d’historique, localisation et tests automatisés.",
+            "Pilotage de l’ingénierie de bout en bout avec Next.js, React, Spring Boot, Java, PostgreSQL, Nginx et Google Cloud Platform, jusqu’à la mise en production et l’exploitation.",
+            "Conception de l’architecture de sécurité OAuth 2.0/OIDC avec Spring Authorization Server : double authentification, JWT, rôles et permissions, contrôles d’autorisation en temps réel, journal d’audit.",
+            "Environnements bêta et production avec Docker, OpenTofu, Ansible, GitHub Actions et Cloudflare Tunnel ; contrôles de sécurité bloquants (Semgrep, Trivy, SBOM), supervision et protection (Google Cloud Ops Agent, CrowdSec).",
+          ],
+        },
+        {
+          id: "moovtrack",
+          name: "MoovTrack, plateforme de suivi de localisation",
+          website: "https://moovtrack.com",
+          bullets: [
+            "Conception et réalisation complètes du produit : étude, design, application Flutter pour Android et iOS, site Next.js, backend Spring Boot et PostgreSQL/PostGIS, infrastructure Google Cloud décrite en code.",
+            "Enregistrement des parcours même sans réseau, partage en direct par lien où chacun ne voit que ce qui lui est montré, repères, visites, zones et historique ; en ligne sur moovtrack.com, Google Play et TestFlight.",
+          ],
+        },
+        {
+          id: "eselio",
+          name: "eSelio, commerce social et paiement protégé",
+          website: "https://eselio.com",
+          bullets: [
+            "Conception du produit : marché, cadre réglementaire, parcours, design, marque et site eselio.com.",
+          ],
+        },
+        {
+          id: "advisory",
+          name: "Conseil et assistance à maîtrise d’ouvrage",
+          bullets: [
+            "Pour un cabinet de conseil : étude de faisabilité, choix et supervision du prestataire, spécifications de six modules, architecture, finalisation de la charte graphique.",
           ],
         },
         {
@@ -86,9 +109,8 @@ export const frenchResume = {
       summary:
         "Intervention sur les applications Flutter mobile, web et desktop de Simulon dédiées aux workflows 3D temps réel et aux effets visuels.",
       bullets: [
-        "Refonte des flux d’assets et de publications, depuis une architecture GraphQL/Ferry/Hive historique vers des services REST réutilisables avec Riverpod, pagination infinie, cache Isar, politiques TTL et stale-while-revalidate, éviction LRU, entités normalisées et synchronisation SSE.",
-        "Profilage et optimisation de workflows Flutter/Unity contraints en ressources : parallélisation du cache et du réseau, sortie des traitements non critiques du chemin principal, réduction des reconstructions et correction des saccades de rafraîchissement et états obsolètes.",
-        "Mise en place de la synchronisation réactive des uploads, favoris, publications et traitements cloud, ainsi que du support Flutter Web/Desktop, des téléchargements, des parcours scène/prise/rendu et du diagnostic de l’intégration Blender.",
+        "Refonte des flux d’assets et de publications vers des services REST avec Riverpod, cache local Isar, pagination infinie et synchronisation en temps réel (SSE).",
+        "Optimisation des performances Flutter/Unity, synchronisation des envois et des traitements cloud, versions web et desktop, diagnostic de l’intégration Blender.",
       ],
     },
     {
@@ -96,18 +118,53 @@ export const frenchResume = {
       company: "Zalisoft",
       location: "Istanbul, Turquie",
       website: "https://www.zalisoft.com",
-      role: "Lead technique frontend, développeur React et Flutter",
+      role: "Développeur, puis responsable technique",
       startDate: "2021-09",
       endDate: "2024-09",
       summary:
-        "Évolution du développement Flutter et React vers le pilotage technique frontend de produits e-commerce, d’agrégation d’actualités, de fintech et d’immobilier.",
+        "Du développement Flutter et React à la responsabilité technique de produits e-commerce, d’actualités, de fintech et d’immobilier, de l’interface au backend et jusqu’à la relation avec les clients.",
       bullets: [
-        "Direction de l’architecture et des livraisons frontend avec Next.js, React, Flutter, Tailwind CSS, SSR, gestion d’état, authentification, autorisation, internationalisation, revue de code et coordination des tâches.",
-        "Réalisation du parcours de paiement web d’Anneler Satılıyor, du panier au 3-D Secure et au suivi de commande, puis refonte de la gestion d’état de l’application Flutter avec BLoC.",
-        "Développement, pour MyNews et CCNews, de fonctions d’extraction et de traduction couvrant plus de 100 langues, avec lecture audio des écrans et clients web/mobile.",
-        "Architecture du frontend de Yeniha.tr, incluant commande et paiement sécurisé, et réalisation d’interfaces complexes, d’animations, d’outils d’administration et d’optimisations SEO pour E-lira.",
+        "Architecture et livraisons avec Next.js, React et Flutter : gestion d’état, authentification, internationalisation, revue de code et coordination des tâches.",
+        "Anneler Satıyor (e-commerce) : parcours de paiement web, du panier au 3-D Secure et au suivi de commande, et refonte de la gestion d’état de l’application Flutter avec BLoC.",
+        "MyNews et CCNews (actualités) : extraction et traduction d’articles dans plus de 100 langues, avec lecture audio.",
+        "Yeniha.tr et E-lira : architecture du frontend, commande et paiement sécurisé, outils d’administration, référencement.",
         "Refonte du site institutionnel de Zalisoft, contribuant à une hausse de visibilité pouvant atteindre 50 %.",
       ],
+    },
+    {
+      id: "freelance",
+      company: "Freelance",
+      location: "À distance",
+      role: "Développeur Android indépendant",
+      startDate: "2020-08",
+      endDate: "2021-09",
+      summary: "Premières missions de développement, menées en parallèle des études.",
+    },
+  ],
+  education: [
+    {
+      id: "firat",
+      school: "Université Fırat",
+      location: "Elazığ, Turquie",
+      detail: "Génie logiciel, première année",
+      startYear: 2020,
+      endYear: 2021,
+    },
+    {
+      id: "aube-nouvelle",
+      school: "Université Aube Nouvelle",
+      location: "Ouagadougou, Burkina Faso",
+      detail: "Génie logiciel, première année",
+      startYear: 2019,
+      endYear: 2020,
+    },
+    {
+      id: "prytanee",
+      school: "Prytanée militaire du Kadiogo",
+      location: "Burkina Faso",
+      detail: "Élève du PMK au Collège militaire Eyadéma (Togo) : bac F2 Électronique, mention Bien",
+      startYear: 2012,
+      endYear: 2019,
     },
   ],
   projects: [
@@ -118,7 +175,7 @@ export const frenchResume = {
       startYear: 2022,
       endYear: 2025,
       description:
-        "Socle Flutter open source prêt pour la production, avec Riverpod, GoRouter, thèmes typés, internationalisation, infrastructure API, génération de code et outillage d’architecture propre.",
+        "Socle Flutter open source prêt pour la production : Riverpod, GoRouter, thèmes typés, génération de code.",
     },
     {
       id: "nextjs-template",
@@ -127,7 +184,7 @@ export const frenchResume = {
       startYear: 2022,
       endYear: 2024,
       description:
-        "Socle Next.js open source orienté entreprise, fondé sur l’App Router, les React Server Components, TypeScript et un outillage complet pour faire évoluer les projets.",
+        "Socle Next.js open source : App Router, React Server Components, TypeScript.",
     },
   ],
   skillGroups: [
