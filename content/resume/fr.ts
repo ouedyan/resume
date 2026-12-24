@@ -69,7 +69,7 @@ export const frenchResume = {
           website: "https://moovtrack.com",
           bullets: [
             "Conception et réalisation complètes du produit : étude, design, application Flutter pour Android et iOS, site Next.js, backend Spring Boot et PostgreSQL/PostGIS, infrastructure Google Cloud décrite en code.",
-            "Enregistrement des parcours même sans réseau, partage en direct par lien où chacun ne voit que ce qui lui est montré, repères, visites, zones et historique ; en ligne sur moovtrack.com, Google Play et TestFlight.",
+            "Enregistrement d’un parcours même sans réseau, partage en direct par lien, contacts, groupes, pages publiques et notifications ; en ligne sur moovtrack.com, Google Play et TestFlight.",
           ],
         },
         {
