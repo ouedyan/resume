@@ -69,7 +69,7 @@ export const englishResume = {
           website: "https://moovtrack.com",
           bullets: [
             "Designed and built the whole product: research, design, Flutter app for Android and iOS, Next.js web app, Spring Boot and PostgreSQL/PostGIS backend, and Google Cloud infrastructure as code.",
-            "Records routes even without a network and shares them live by link, each viewer seeing only what they are given; markers, visits, zones, and history. Live on moovtrack.com, Google Play, and TestFlight.",
+            "Offline-safe route recording, live sharing by link, contacts, groups, public pages, and notifications; live on moovtrack.com, Google Play, and TestFlight.",
           ],
         },
         {
