@@ -4,7 +4,7 @@ export const frenchResume = {
   locale: "fr",
   seo: {
     description:
-      "Ingénieur logiciel senior spécialisé en Flutter, sécurité Spring Boot, Next.js, Google Cloud et mise en production de plateformes fiables.",
+      "Développeur logiciel spécialisé en Flutter, sécurité Spring Boot, Next.js, Google Cloud et mise en production de plateformes fiables.",
   },
   sections: {
     workExperience: "Expérience professionnelle",
@@ -22,7 +22,7 @@ export const frenchResume = {
   },
   profile: {
     name: "Yan OUEDRAOGO",
-    headline: "Ingénieur logiciel senior full-stack et plateforme",
+    headline: "Développeur logiciel full-stack et plateforme",
     location: "Ouagadougou, Burkina Faso",
     email: "yanouedraogo5@gmail.com",
     phone: "+226 56 71 06 42",
@@ -35,8 +35,8 @@ export const frenchResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Ingénieur logiciel senior et fondateur de SELINEXT, avec plus de six ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud, de l’étude à l’exploitation. Réalisations récentes : une plateforme de formation et d’évaluation pour un groupe bancaire, MoovTrack (plateforme de suivi de localisation sur le web, Android et iOS) et des missions pour des équipes en Turquie et en Afrique du Sud, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité.",
-    currentRole: "Fondateur et ingénieur logiciel principal",
+      "Développeur logiciel et fondateur de SELINEXT, avec plus de six ans d’expérience dans la conception de produits web et mobiles, de backends sécurisés et de plateformes cloud, de l’étude à l’exploitation. Réalisations récentes : une plateforme de formation et d’évaluation pour un groupe bancaire, MoovTrack (plateforme de suivi de localisation sur le web, Android et iOS) et des missions pour des équipes en Turquie et en Afrique du Sud, avec une attention particulière portée à la sécurité, aux performances et à la fiabilité.",
+    currentRole: "Fondateur et développeur principal",
     currentOrganization: {
       name: "SELINEXT",
       url: "https://www.selinext.com",
@@ -48,7 +48,7 @@ export const frenchResume = {
       company: "SELINEXT",
       location: "Ouagadougou, Burkina Faso",
       website: "https://www.selinext.com",
-      role: "Fondateur et ingénieur logiciel principal",
+      role: "Fondateur et développeur principal",
       startDate: "2024-09",
       endDate: null,
       summary:
@@ -103,7 +103,7 @@ export const frenchResume = {
       company: "Simulon",
       location: "À distance",
       website: "https://www.simulon.com",
-      role: "Ingénieur logiciel — mission contractuelle",
+      role: "Développeur logiciel — mission contractuelle",
       startDate: "2025-08",
       endDate: "2026-01",
       summary:

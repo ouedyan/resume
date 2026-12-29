@@ -4,7 +4,7 @@ export const englishResume = {
   locale: "en",
   seo: {
     description:
-      "Senior full-stack and platform engineer specializing in Flutter, Spring Boot security, Next.js, Google Cloud, and production delivery.",
+      "Full-stack and platform developer specializing in Flutter, Spring Boot security, Next.js, Google Cloud, and production delivery.",
   },
   sections: {
     workExperience: "Work Experience",
@@ -22,7 +22,7 @@ export const englishResume = {
   },
   profile: {
     name: "Yan OUEDRAOGO",
-    headline: "Senior Full-Stack & Platform Engineer",
+    headline: "Full-Stack & Platform Developer",
     location: "Ouagadougou, Burkina Faso",
     email: "yanouedraogo5@gmail.com",
     phone: "+226 56 71 06 42",
@@ -35,8 +35,8 @@ export const englishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Senior software engineer and founder of SELINEXT, with more than six years of experience building web and mobile products, secure backends, and cloud platforms, from research to operations. Recent work includes a training and evaluation platform for a banking group, MoovTrack (location tracking platform on the web, Android, and iOS), and contracts with teams in Türkiye and South Africa, with particular attention to security, performance, and reliability.",
-    currentRole: "Founder & Principal Software Engineer",
+      "Software developer and founder of SELINEXT, with more than six years of experience building web and mobile products, secure backends, and cloud platforms, from research to operations. Recent work includes a training and evaluation platform for a banking group, MoovTrack (location tracking platform on the web, Android, and iOS), and contracts with teams in Türkiye and South Africa, with particular attention to security, performance, and reliability.",
+    currentRole: "Founder & Lead Developer",
     currentOrganization: {
       name: "SELINEXT",
       url: "https://www.selinext.com",
@@ -48,7 +48,7 @@ export const englishResume = {
       company: "SELINEXT",
       location: "Ouagadougou, Burkina Faso",
       website: "https://www.selinext.com",
-      role: "Founder & Principal Software Engineer",
+      role: "Founder & Lead Developer",
       startDate: "2024-09",
       endDate: null,
       summary:
@@ -103,7 +103,7 @@ export const englishResume = {
       company: "Simulon",
       location: "Remote",
       website: "https://www.simulon.com",
-      role: "Contract Software Engineer",
+      role: "Contract Software Developer",
       startDate: "2025-08",
       endDate: "2026-01",
       summary:
