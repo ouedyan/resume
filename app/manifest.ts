@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Yan OUEDRAOGO — Resume",
     short_name: "Yan Resume",
     description:
-      "Multilingual resume of Yan OUEDRAOGO, Senior Full-Stack & Platform Engineer.",
+      "Multilingual resume of Yan OUEDRAOGO, Full-Stack & Platform Developer.",
     start_url: "/en",
     scope: "/",
     display: "standalone",

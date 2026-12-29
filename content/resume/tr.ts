@@ -4,7 +4,7 @@ export const turkishResume = {
   locale: "tr",
   seo: {
     description:
-      "Flutter, Spring Boot güvenliği, Next.js, Google Cloud ve üretim sistemlerinde uzman kıdemli full-stack ve platform mühendisi.",
+      "Flutter, Spring Boot güvenliği, Next.js, Google Cloud ve üretim sistemlerinde uzman full-stack ve platform geliştiricisi.",
   },
   sections: {
     workExperience: "İş Deneyimi",
@@ -22,7 +22,7 @@ export const turkishResume = {
   },
   profile: {
     name: "Yan OUEDRAOGO",
-    headline: "Kıdemli Full-Stack ve Platform Mühendisi",
+    headline: "Full-Stack ve Platform Geliştiricisi",
     location: "Ouagadougou, Burkina Faso",
     email: "yanouedraogo5@gmail.com",
     phone: "+226 56 71 06 42",
@@ -35,8 +35,8 @@ export const turkishResume = {
       url: "https://github.com/ouedyan",
     },
     summary:
-      "Web ve mobil ürünler, güvenli backend sistemleri ve bulut platformları geliştirmede altı yılı aşkın deneyime sahip kıdemli yazılım mühendisi; SELINEXT’in kurucusu. Son çalışmaları arasında bir bankacılık grubu için eğitim ve değerlendirme platformu, MoovTrack (web, Android ve iOS’ta konum takip platformu) ile Türkiye ve Güney Afrika’daki ekiplerle yürütülen projeler yer alıyor. Güvenlik, performans ve güvenilirliğe özel önem veriyor.",
-    currentRole: "Kurucu ve Baş Yazılım Mühendisi",
+      "Web ve mobil ürünler, güvenli backend sistemleri ve bulut platformları geliştirmede altı yılı aşkın deneyime sahip yazılım geliştirici; SELINEXT’in kurucusu. Son çalışmaları arasında bir bankacılık grubu için eğitim ve değerlendirme platformu, MoovTrack (web, Android ve iOS’ta konum takip platformu) ile Türkiye ve Güney Afrika’daki ekiplerle yürütülen projeler yer alıyor. Güvenlik, performans ve güvenilirliğe özel önem veriyor.",
+    currentRole: "Kurucu ve Baş Geliştirici",
     currentOrganization: {
       name: "SELINEXT",
       url: "https://www.selinext.com",
@@ -48,7 +48,7 @@ export const turkishResume = {
       company: "SELINEXT",
       location: "Ouagadougou, Burkina Faso",
       website: "https://www.selinext.com",
-      role: "Kurucu ve Baş Yazılım Mühendisi",
+      role: "Kurucu ve Baş Geliştirici",
       startDate: "2024-09",
       endDate: null,
       summary:
@@ -103,7 +103,7 @@ export const turkishResume = {
       company: "Simulon",
       location: "Uzaktan",
       website: "https://www.simulon.com",
-      role: "Sözleşmeli Yazılım Mühendisi",
+      role: "Sözleşmeli Yazılım Geliştirici",
       startDate: "2025-08",
       endDate: "2026-01",
       summary:

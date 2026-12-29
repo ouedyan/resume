@@ -18,15 +18,15 @@ test("exposes the complete supported locale set", () => {
 test("uses independently authored professional headlines", () => {
   assert.equal(
     getResume("en").profile.headline,
-    "Senior Full-Stack & Platform Engineer",
+    "Full-Stack & Platform Developer",
   );
   assert.equal(
     getResume("fr").profile.headline,
-    "Ingénieur logiciel senior full-stack et plateforme",
+    "Développeur logiciel full-stack et plateforme",
   );
   assert.equal(
     getResume("tr").profile.headline,
-    "Kıdemli Full-Stack ve Platform Mühendisi",
+    "Full-Stack ve Platform Geliştiricisi",
   );
 });
 
